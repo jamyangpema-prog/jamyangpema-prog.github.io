@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" aria-hidden="true" fill="none" stroke="#9DB6CF">
+<defs><pattern id="hg" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke-width=".4" opacity=".5"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#hg)" stroke="none"/>
+<path d="M520 720V200" stroke-width="2"/>
+<path d="M520 190V120" stroke-dasharray="14 5 3 5" stroke-width=".8"/>
+<circle cx="520" cy="104" r="16" stroke-width="1"/>
+<path d="M680 720V200" stroke-width="2"/>
+<path d="M680 190V120" stroke-dasharray="14 5 3 5" stroke-width=".8"/>
+<circle cx="680" cy="104" r="16" stroke-width="1"/>
+<path d="M840 720V200" stroke-width="2"/>
+<path d="M840 190V120" stroke-dasharray="14 5 3 5" stroke-width=".8"/>
+<circle cx="840" cy="104" r="16" stroke-width="1"/>
+<path d="M1000 720V200" stroke-width="2"/>
+<path d="M1000 190V120" stroke-dasharray="14 5 3 5" stroke-width=".8"/>
+<circle cx="1000" cy="104" r="16" stroke-width="1"/>
+<path d="M1160 720V200" stroke-width="2"/>
+<path d="M1160 190V120" stroke-dasharray="14 5 3 5" stroke-width=".8"/>
+<circle cx="1160" cy="104" r="16" stroke-width="1"/>
+<path d="M520 580H1160" stroke-width="2"/>
+<path d="M520 460H1160" stroke-width="2"/>
+<path d="M520 340H1160" stroke-width="2"/>
+<path d="M520 220H1160" stroke-width="2"/>
+<path d="M1170 700h30M1180 692l10 8-10 8" stroke-width="1"/>
+<path d="M1170 580h30M1180 572l10 8-10 8" stroke-width="1"/>
+<path d="M1170 460h30M1180 452l10 8-10 8" stroke-width="1"/>
+<path d="M1170 340h30M1180 332l10 8-10 8" stroke-width="1"/>
+<path d="M1170 220h30M1180 212l10 8-10 8" stroke-width="1"/>
+<path d="M440 700H1200" stroke-width="2.5"/>
+<path d="M440 700l-10 12" stroke-width=".6"/>
+<path d="M454 700l-10 12" stroke-width=".6"/>
+<path d="M468 700l-10 12" stroke-width=".6"/>
+<path d="M482 700l-10 12" stroke-width=".6"/>
+<path d="M496 700l-10 12" stroke-width=".6"/>
+<path d="M510 700l-10 12" stroke-width=".6"/>
+<path d="M524 700l-10 12" stroke-width=".6"/>
+<path d="M538 700l-10 12" stroke-width=".6"/>
+<path d="M552 700l-10 12" stroke-width=".6"/>
+<path d="M566 700l-10 12" stroke-width=".6"/>
+<path d="M580 700l-10 12" stroke-width=".6"/>
+<path d="M594 700l-10 12" stroke-width=".6"/>
+<path d="M608 700l-10 12" stroke-width=".6"/>
+<path d="M622 700l-10 12" stroke-width=".6"/>
+<path d="M636 700l-10 12" stroke-width=".6"/>
+<path d="M650 700l-10 12" stroke-width=".6"/>
+<path d="M664 700l-10 12" stroke-width=".6"/>
+<path d="M678 700l-10 12" stroke-width=".6"/>
+<path d="M692 700l-10 12" stroke-width=".6"/>
+<path d="M706 700l-10 12" stroke-width=".6"/>
+<path d="M720 700l-10 12" stroke-width=".6"/>
+<path d="M734 700l-10 12" stroke-width=".6"/>
+<path d="M748 700l-10 12" stroke-width=".6"/>
+<path d="M762 700l-10 12" stroke-width=".6"/>
+<path d="M776 700l-10 12" stroke-width=".6"/>
+<path d="M790 700l-10 12" stroke-width=".6"/>
+<path d="M804 700l-10 12" stroke-width=".6"/>
+<path d="M818 700l-10 12" stroke-width=".6"/>
+<path d="M832 700l-10 12" stroke-width=".6"/>
+<path d="M846 700l-10 12" stroke-width=".6"/>
+<path d="M860 700l-10 12" stroke-width=".6"/>
+<path d="M874 700l-10 12" stroke-width=".6"/>
+<path d="M888 700l-10 12" stroke-width=".6"/>
+<path d="M902 700l-10 12" stroke-width=".6"/>
+<path d="M916 700l-10 12" stroke-width=".6"/>
+<path d="M930 700l-10 12" stroke-width=".6"/>
+<path d="M944 700l-10 12" stroke-width=".6"/>
+<path d="M958 700l-10 12" stroke-width=".6"/>
+<path d="M972 700l-10 12" stroke-width=".6"/>
+<path d="M986 700l-10 12" stroke-width=".6"/>
+<path d="M1000 700l-10 12" stroke-width=".6"/>
+<path d="M1014 700l-10 12" stroke-width=".6"/>
+<path d="M1028 700l-10 12" stroke-width=".6"/>
+<path d="M1042 700l-10 12" stroke-width=".6"/>
+<path d="M1056 700l-10 12" stroke-width=".6"/>
+<path d="M1070 700l-10 12" stroke-width=".6"/>
+<path d="M1084 700l-10 12" stroke-width=".6"/>
+<path d="M1098 700l-10 12" stroke-width=".6"/>
+<path d="M1112 700l-10 12" stroke-width=".6"/>
+<path d="M1126 700l-10 12" stroke-width=".6"/>
+<path d="M1140 700l-10 12" stroke-width=".6"/>
+<path d="M1154 700l-10 12" stroke-width=".6"/>
+<path d="M1168 700l-10 12" stroke-width=".6"/>
+<path d="M1182 700l-10 12" stroke-width=".6"/>
+<path d="M1196 700l-10 12" stroke-width=".6"/>
+<rect x="496" y="712" width="48" height="22" stroke-width="1"/>
+<rect x="656" y="712" width="48" height="22" stroke-width="1"/>
+<rect x="816" y="712" width="48" height="22" stroke-width="1"/>
+<rect x="976" y="712" width="48" height="22" stroke-width="1"/>
+<rect x="1136" y="712" width="48" height="22" stroke-width="1"/>
+<path d="M520 760H680M520 752v16M680 752v16" stroke-width=".8"/>
+<path d="M680 600 Q760 640 840 600" stroke-width="1.2"/>
+<path d="M760 70h320" stroke-width=".8"/><path d="M760 62v16M1080 62v16" stroke-width=".8"/>
+</svg>

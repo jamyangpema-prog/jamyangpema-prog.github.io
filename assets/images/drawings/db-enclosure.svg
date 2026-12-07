@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustrative schematic: DB enclosure model">
+<defs>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#C9D5E2" stroke-width=".5"/></pattern>
+<pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#C9D5E2" stroke-width="1"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#5B7A99" stroke-width="1"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="#1B3350"/></marker>
+</defs>
+<rect width="800" height="500" fill="#F2F5F8"/>
+<rect width="800" height="500" fill="url(#G)"/>
+<rect x="12" y="12" width="776" height="476" fill="none" stroke="#1B3350" stroke-width="1.5"/>
+<g font-family="IBM Plex Mono, ui-monospace, monospace" fill="#1B3350">
+<polygon points="307.4,285.0 506.6,400.0 506.6,210.0 307.4,95.0" fill="#D9E2EB" stroke="#1B3350" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="619.2,335.0 506.6,400.0 506.6,210.0 619.2,145.0" fill="#C3D0DD" stroke="#1B3350" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="420.0,30.0 619.2,145.0 506.6,210.0 307.4,95.0" fill="#EDF1F5" stroke="#1B3350" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="319.5,278.0 494.5,379.0 494.5,217.0 319.5,116.0" fill="none" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="335.1,261.0 366.3,279.0 366.3,237.0 335.1,219.0" fill="#8EA6BF" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.4,293.5 422.6,311.5 422.6,269.5 391.4,251.5" fill="#8EA6BF" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="447.7,326.0 478.9,344.0 478.9,302.0 447.7,284.0" fill="#8EA6BF" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="359.4,210.0 397.5,232.0 397.5,187.0 359.4,165.0" fill="#8EA6BF" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="415.7,242.5 453.8,264.5 453.8,219.5 415.7,197.5" fill="#8EA6BF" stroke="#1B3350" stroke-width="1" stroke-linejoin="round"/>
+<path d="M415.7 92.5 v-30 L510.9 117.5 v30" fill="none" stroke="#1B3350" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="70" font-size="10">CARRY HANDLE</text><path d="M558 66 L463 90" stroke="#1B3350" stroke-width=".6"/>
+<text x="60" y="420" font-size="10">SOCKET CUT-OUTS</text><path d="M150 410 L351 250" stroke="#1B3350" stroke-width=".6"/>
+<text x="60" y="150" font-size="10">BEZEL</text><path d="M100 146 L320 116" stroke="#1B3350" stroke-width=".6"/>
+<text x="600" y="330" font-size="10">BRANDING PANEL</text><path d="M598 326 L563 272" stroke="#1B3350" stroke-width=".6"/>
+<text x="40" y="455" font-size="10" fill="#5B7A99">ISOMETRIC · CAD RENDER PLACEHOLDER</text>
+<g transform="translate(538 438)">
+<rect width="250" height="50" fill="#F2F5F8" stroke="#1B3350"/>
+<path d="M0 22H250M170 0V50" stroke="#1B3350" stroke-width=".8"/>
+<text x="8" y="15" font-size="10" font-weight="600">DB ENCLOSURE MODEL</text>
+<text x="8" y="38" font-size="8.5" fill="#5B7A99">ILLUSTRATIVE · NOT TO SCALE</text>
+<text x="178" y="15" font-size="8.5" fill="#5B7A99">REF</text>
+<text x="178" y="38" font-size="11" font-weight="600">P-05</text>
+</g>
+</g>
+</svg>

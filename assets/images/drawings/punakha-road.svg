@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustrative schematic: Typical road cross section">
+<defs>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#C9D5E2" stroke-width=".5"/></pattern>
+<pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#C9D5E2" stroke-width="1"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#5B7A99" stroke-width="1"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="#1B3350"/></marker>
+</defs>
+<rect width="800" height="500" fill="#F2F5F8"/>
+<rect width="800" height="500" fill="url(#G)"/>
+<rect x="12" y="12" width="776" height="476" fill="none" stroke="#1B3350" stroke-width="1.5"/>
+<g font-family="IBM Plex Mono, ui-monospace, monospace" fill="#1B3350">
+<path d="M40 330 L170 210 L250 210" fill="none" stroke="#1B3350" stroke-width="1.2"/>
+<path d="M40 330 L170 210 L250 210 L250 330Z" fill="url(#hatch)" opacity=".5"/>
+<path d="M250 260 H560" stroke="#1B3350" stroke-width="1.4"/>
+<rect x="280" y="246" width="250" height="14" fill="#C9D5E2" stroke="#1B3350"/>
+<rect x="280" y="232" width="250" height="14" fill="#8EA6BF" stroke="#1B3350"/>
+<path d="M280 232 Q405 226 530 232" fill="none" stroke="#1B3350" stroke-width="1.6"/>
+<path d="M250 236 L262 260 L274 236" fill="none" stroke="#1B3350" stroke-width="1.4"/>
+<text x="200" y="196" font-size="10">CUT BATTER</text>
+<path d="M560 260 L560 380 L620 380 L590 260Z" fill="#E6ECF2" stroke="#1B3350" stroke-width="1.4"/>
+<path d="M590 260 L740 400" stroke="#1B3350" stroke-dasharray="6 4"/>
+<path d="M566 275h50" stroke="#5B7A99" stroke-width=".6"/>
+<path d="M566 301h50" stroke="#5B7A99" stroke-width=".6"/>
+<path d="M566 327h50" stroke="#5B7A99" stroke-width=".6"/>
+<path d="M566 353h50" stroke="#5B7A99" stroke-width=".6"/>
+<path d="M566 379h50" stroke="#5B7A99" stroke-width=".6"/>
+<text x="600" y="230" font-size="10">RETAINING WALL</text><path d="M620 234 L590 290" stroke="#1B3350" stroke-width=".6"/>
+<text x="330" y="212" font-size="10">PAVEMENT</text><path d="M370 216 L380 236" stroke="#1B3350" stroke-width=".6"/>
+<text x="196" y="292" font-size="10">DRAIN</text><path d="M232 288 L258 252" stroke="#1B3350" stroke-width=".6"/>
+<text x="335" y="290" font-size="10">BASE / SUB-BASE</text>
+<path d="M280 330H530" stroke="#1B3350" stroke-width=".8" marker-start="url(#a)" marker-end="url(#a)"/><path d="M280 324V336M530 324V336" stroke="#1B3350" stroke-width=".8"/><text x="405.0" y="324" font-size="11" text-anchor="middle">CARRIAGEWAY</text>
+<path d="M405 150V420" stroke="#5B7A99" stroke-dasharray="10 4 2 4" stroke-width=".8"/><text x="410" y="146" font-size="10">CL</text>
+<text x="40" y="455" font-size="10" fill="#5B7A99">TYPICAL HILL-ROAD CROSS SECTION · 20 KM CONTRACT</text>
+<g transform="translate(538 438)">
+<rect width="250" height="50" fill="#F2F5F8" stroke="#1B3350"/>
+<path d="M0 22H250M170 0V50" stroke="#1B3350" stroke-width=".8"/>
+<text x="8" y="15" font-size="10" font-weight="600">TYPICAL ROAD CROSS SECTION</text>
+<text x="8" y="38" font-size="8.5" fill="#5B7A99">ILLUSTRATIVE · NOT TO SCALE</text>
+<text x="178" y="15" font-size="8.5" fill="#5B7A99">REF</text>
+<text x="178" y="38" font-size="11" font-weight="600">P-03</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "Jamyang Pema · Civil Engineer",
+  "short_name": "J. Pema",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#0B1A2C",
+  "theme_color": "#0E1F33",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

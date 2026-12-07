@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found | Jamyang Pema</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0E1F33">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+  <style>
+    :root { --navy: #0B1A2C; --steel: #9DB6CF; --soft: #A9BBCD; --white: #fff; --accent: #2F6EA5; color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; display: grid; place-items: center; background: var(--navy); color: var(--white);
+      font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif; line-height: 1.6;
+      background-image: linear-gradient(rgba(157,182,207,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(157,182,207,.07) 1px, transparent 1px);
+      background-size: 40px 40px;
+      padding: 2rem max(16px, env(safe-area-inset-right, 0px)) 2rem max(16px, env(safe-area-inset-left, 0px));
+    }
+    main { max-width: 38rem; width: 100%; }
+    .code { font-family: "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--steel); }
+    h1 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: clamp(3.5rem, 12vw, 7rem); line-height: .95; margin: .75rem 0 1rem; }
+    p { color: var(--soft); margin: 0 0 1rem; font-size: 1.1rem; }
+    .block { border: 1.5px solid var(--steel); margin-top: 2rem; display: grid; grid-template-columns: 1fr auto; font-family: "IBM Plex Mono", monospace; font-size: .75rem; }
+    .block span { padding: .6rem .8rem; color: var(--steel); }
+    .block span + span { border-left: 1px solid var(--steel); color: var(--white); }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+    a.btn { display: inline-flex; align-items: center; min-height: 3rem; padding: .75rem 1.3rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(233,239,245,.45); color: var(--white); border-radius: 2px; }
+    a.btn.primary { background: var(--accent); border-color: var(--accent); }
+    a.btn:hover { border-color: var(--white); }
+    a:focus-visible { outline: 2px solid var(--steel); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">Error 404 · Sheet not found</p>
+    <h1>This page isn't in the drawing set.</h1>
+    <p>The link may be out of date, or the address may have a typo. Everything on this site is on the home page.</p>
+    <div class="actions">
+      <a class="btn primary" href="/">Go to the home page</a>
+      <a class="btn" href="/#projects">See my projects</a>
+      <a class="btn" href="/#contact">Contact me</a>
+    </div>
+    <div class="block"><span>JAMYANG PEMA · CIVIL ENGINEER · PERTH WA</span><span>REF 404</span></div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustrative schematic: Staff residence, zones A–C">
+<defs>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#C9D5E2" stroke-width=".5"/></pattern>
+<pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#C9D5E2" stroke-width="1"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#5B7A99" stroke-width="1"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="#1B3350"/></marker>
+</defs>
+<rect width="800" height="500" fill="#F2F5F8"/>
+<rect width="800" height="500" fill="url(#G)"/>
+<rect x="12" y="12" width="776" height="476" fill="none" stroke="#1B3350" stroke-width="1.5"/>
+<g font-family="IBM Plex Mono, ui-monospace, monospace" fill="#1B3350">
+<path d="M70 380H730" stroke="#1B3350" stroke-width="2"/>
+<rect x="70" y="380" width="660" height="14" fill="url(#hatch)" stroke="none"/>
+<rect x="110" y="200" width="220" height="180" fill="#E6ECF2" stroke="#1B3350" stroke-width="1.4"/>
+<path d="M110 290H330" stroke="#1B3350" stroke-width="2.4"/>
+<path d="M100 200L220.0 160L340 200Z" fill="#F2F5F8" stroke="#1B3350" stroke-width="1.4"/>
+<rect x="128" y="222" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="128" y="312" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M128 236h32M128 326h32" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="174" y="222" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="174" y="312" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M174 236h32M174 326h32" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="220" y="222" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="220" y="312" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M220 236h32M220 326h32" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="266" y="222" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="266" y="312" width="32" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M266 236h32M266 326h32" stroke="#5B7A99" stroke-width=".6"/>
+<text x="220.0" y="420" font-size="12" text-anchor="middle" font-weight="600">ZONE A</text>
+<rect x="350" y="200" width="180" height="180" fill="#E6ECF2" stroke="#1B3350" stroke-width="1.4"/>
+<path d="M350 290H530" stroke="#1B3350" stroke-width="2.4"/>
+<path d="M340 200L440.0 160L540 200Z" fill="#F2F5F8" stroke="#1B3350" stroke-width="1.4"/>
+<rect x="368" y="222" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="368" y="312" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M368 236h34M368 326h34" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="416" y="222" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="416" y="312" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M416 236h34M416 326h34" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="464" y="222" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="464" y="312" width="34" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M464 236h34M464 326h34" stroke="#5B7A99" stroke-width=".6"/>
+<text x="440.0" y="420" font-size="12" text-anchor="middle" font-weight="600">ZONE B</text>
+<rect x="550" y="200" width="140" height="180" fill="#E6ECF2" stroke="#1B3350" stroke-width="1.4"/>
+<path d="M550 290H690" stroke="#1B3350" stroke-width="2.4"/>
+<path d="M540 200L620.0 160L700 200Z" fill="#F2F5F8" stroke="#1B3350" stroke-width="1.4"/>
+<rect x="568" y="222" width="38" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="568" y="312" width="38" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M568 236h38M568 326h38" stroke="#5B7A99" stroke-width=".6"/>
+<rect x="620" y="222" width="38" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<rect x="620" y="312" width="38" height="44" fill="none" stroke="#5B7A99" stroke-width="1.2"/>
+<path d="M620 236h38M620 326h38" stroke="#5B7A99" stroke-width=".6"/>
+<text x="620.0" y="420" font-size="12" text-anchor="middle" font-weight="600">ZONE C</text>
+<path d="M696 290H722M696 380H722" stroke="#1B3350"/><text x="726" y="294" font-size="10">L1</text><text x="726" y="384" font-size="10">GL</text>
+<text x="40" y="465" font-size="10" fill="#5B7A99">FRONT ELEVATION · RCC FRAME · BRICK INFILL · TIMBER FACADE</text>
+<g transform="translate(538 438)">
+<rect width="250" height="50" fill="#F2F5F8" stroke="#1B3350"/>
+<path d="M0 22H250M170 0V50" stroke="#1B3350" stroke-width=".8"/>
+<text x="8" y="15" font-size="10" font-weight="600">STAFF RESIDENCE, ZONES A–C</text>
+<text x="8" y="38" font-size="8.5" fill="#5B7A99">ILLUSTRATIVE · NOT TO SCALE</text>
+<text x="178" y="15" font-size="8.5" fill="#5B7A99">REF</text>
+<text x="178" y="38" font-size="11" font-weight="600">P-01</text>
+</g>
+</g>
+</svg>

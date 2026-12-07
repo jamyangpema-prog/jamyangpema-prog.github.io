@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Portrait placeholder">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1F3A5A" stroke-width="1"/></pattern></defs>
+<rect width="480" height="600" fill="#11243B"/>
+<rect width="480" height="600" fill="url(#g)"/>
+<g fill="none" stroke="#5B7A99" stroke-width="2">
+<circle cx="240" cy="230" r="78"/>
+<path d="M96 520c12-100 72-160 144-160s132 60 144 160"/>
+</g>
+<g stroke="#9DB6CF" stroke-width="1" stroke-dasharray="6 6" fill="none"><path d="M240 120V560M60 230H420"/></g>
+<g font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="middle">
+<text x="240" y="60" font-size="15" fill="#9DB6CF" letter-spacing="3">PORTRAIT PLACEHOLDER</text>
+<text x="240" y="578" font-size="12" fill="#7F9BB8">Replace with your photo · 4:5</text>
+</g>
+</svg>
